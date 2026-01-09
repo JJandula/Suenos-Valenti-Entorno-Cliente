@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sueños Valenti – Portal Espiritual</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/8795/8795859.png">
+</head>
+
+<body class="dark">
+
+    <header>
+        <div class="header-top">
+            <h1>Sueños Valenti</h1>
+            <button id="btn-tema" class="btn-tema" title="Cambiar tema">
+                <span id="icono-tema">🌙</span>
+            </button>
+        </div>
+        <p>Sesiones Interactivas de Supra Consciencia</p>
+        <nav>
+            <button id="btn-ver-sesiones" class="btn-nav">Ver Sesiones</button>
+            <button id="btn-ver-carrito" class="btn-nav">Mi Carrito</button>
+        </nav>
+    </header>
+
+    <main id="app">
+        <section id="seccion-sesiones">
+            <h2>Nuestras Sesiones</h2>
+
+            <input type="text" id="buscador" placeholder="Buscar por nombre...">
+
+            <div id="contenedor-sesiones"></div>
+        </section>
+
+        <section id="seccion-carrito" style="display:none;">
+            <h2>Tu Carrito Espiritual</h2>
+
+            <div id="contenedor-carrito"></div>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <button id="btn-vaciar" style="background-color: #ff7675; width: auto;">Vaciar Carrito</button>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

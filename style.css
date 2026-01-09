@@ -1,0 +1,293 @@
+:root {
+    --bg-color: #0f0c29;
+    --card-bg: #1b1b3a;
+    --text-color: #e9ecef;
+    --primary-color: #00d2d3;
+    --accent-color: #a29bfe;
+    --border-radius: 16px;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    --transition: all 0.3s ease;
+    --border-item: rgba(255, 255, 255, 0.1);
+}
+
+body.light {
+    --bg-color: #f4f7f6;
+    --card-bg: #ffffff;
+    --text-color: #2d3436;
+    --primary-color: #6c5ce7;
+    --shadow: 0 10px 30px rgba(108, 92, 231, 0.1);
+    --border-item: rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    transition: var(--transition);
+}
+
+header {
+    position: relative;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+h1 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 2rem 0;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color: var(--accent-color);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.btn-tema {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--card-bg);
+    border: 2px solid var(--primary-color);
+    color: var(--text-color);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: var(--transition);
+    box-shadow: var(--shadow);
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+#buscador {
+    display: block;
+    width: 90%;
+    max-width: 500px;
+    margin: 0 auto 2rem;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 2px solid #ddd;
+    background: var(--card-bg);
+    color: var(--text-color);
+}
+
+#contenedor-sesiones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjeta-sesion {
+    background: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.tarjeta-sesion:hover {
+    transform: translateY(-5px);
+}
+
+#seccion-carrito {
+    max-width: 800px;
+    margin: 2rem auto;
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.carrito-header, .carrito-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.carrito-header {
+    padding: 1rem 0;
+    border-bottom: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.col-nombre, .carrito-item > div:first-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.carrito-item h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.col-cantidad, .controles-cantidad {
+    width: 110px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.col-subtotal, .carrito-item-subtotal {
+    width: 100px;
+    flex-shrink: 0;
+    text-align: right;
+}
+
+.col-espacio, .btn-eliminar {
+    width: 32px;
+    flex-shrink: 0;
+}
+
+.carrito-item {
+    padding: 1.2rem 0;
+}
+
+.carrito-item:not(:nth-last-child(2)) {
+    border-bottom: 1px solid var(--border-item);
+}
+
+.carrito-item:first-child:nth-last-child(2) {
+    border-bottom: none;
+}
+
+/* --- BOTONES DE CANTIDAD ORIGINALES --- */
+.btn-qty {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.controles-cantidad {
+    gap: 12px;
+}
+
+.carrito-item-subtotal {
+    font-weight: 700;
+}
+
+/* --- BOTÓN ELIMINAR ORIGINAL --- */
+.btn-eliminar {
+    background: #ff7675;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.total-seccion {
+    text-align: right;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    margin-top: 2rem;
+    border-top: 2px solid var(--primary-color);
+    padding-top: 1rem;
+}
+
+button {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: var(--transition);
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+#btn-vaciar {
+    display: block;
+    margin: 20px auto 0;
+    background-color: #ff7675;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 12px;
+}
+
+#contenedor-notificaciones {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+    z-index: 9999;
+}
+
+.notificacion {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    font-weight: bold;
+    min-width: 250px;
+    animation: slideInRight 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-right: 5px solid var(--accent-color);
+}
+
+@keyframes slideInRight {
+    from { transform: translateX(110%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.fade-out {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: all 0.5s ease;
+}

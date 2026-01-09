@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "nombre": "Viaje al Ser Interno",
+    "precio": 105,
+    "categoria": "Meditación",
+    "descripcion": "Exploración profunda de los centros de energía."
+  },
+  {
+    "id": 2,
+    "nombre": "Meditación del Despertar",
+    "precio": 200,
+    "categoria": "Consciencia",
+    "descripcion": "Técnicas avanzadas para el enfoque mental."
+  },
+  {
+    "id": 3,
+    "nombre": "Conexión SupraConsciente",
+    "precio": 205,
+    "categoria": "Espiritualidad",
+    "descripcion": "Sincronización con planos superiores."
+  },
+  {
+    "id": 4,
+    "nombre": "Sanación Vital",
+    "precio": 85,
+    "categoria": "Terapia",
+    "descripcion": "Equilibrio emocional y liberación de estrés."
+  },
+  {
+    "id": 5,
+    "nombre": "Taller de Sueños Lúcidos",
+    "precio": 150,
+    "categoria": "Onírico",
+    "descripcion": "Control y recuerdo de tus experiencias nocturnas."
+  },
+  {
+    "id": 6,
+    "nombre": "Retiro Digital de Silencio",
+    "precio": 320,
+    "categoria": "Bienestar",
+    "descripcion": "Desconexión total para reconectar con el presente."
+  },
+  {
+    "id": 7,
+    "nombre": "Lectura de Registros",
+    "precio": 120,
+    "categoria": "Guía",
+    "descripcion": "Consulta de memorias del alma y propósito de vida."
+  },
+  {
+    "id": 8,
+    "nombre": "Armonización Sonora",
+    "precio": 95,
+    "categoria": "Sonoterapia",
+    "descripcion": "Baño de cuencos de cuarzo y frecuencias sanadoras."
+  },
+  {
+    "id": 9,
+    "nombre": "Iniciación al Mindfulness",
+    "precio": 60,
+    "categoria": "Bienestar",
+    "descripcion": "Pasos básicos para una vida más consciente."
+  },
+  {
+    "id": 10,
+    "nombre": "Masterclass: Geometría Sagrada",
+    "precio": 180,
+    "categoria": "Conocimiento",
+    "descripcion": "El lenguaje matemático de la creación espiritual."
+  },
+  {
+    "id": 11,
+    "nombre": "Retorno a la Calma",
+    "precio": 75,
+    "categoria": "Relajación",
+    "descripcion": "Técnicas de respiración consciente para reducir la ansiedad diaria."
+  },
+  {
+    "id": 12,
+    "nombre": "Exploración de Chakras",
+    "precio": 130,
+    "categoria": "Energía",
+    "descripcion": "Alineación y limpieza de los siete centros energéticos principales."
+  }
+]
